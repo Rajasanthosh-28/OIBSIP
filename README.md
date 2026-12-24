@@ -68,3 +68,23 @@ OnlineReservationSystem
 5. Allow Maven to download the dependencies.
 6. Run Main.java.
 7. Log in using your configured user account.
+
+## Application Screenshots
+
+### Login Page
+![Login](screenshots/Screenshot 2026-12-24 223537.png)
+
+### Dashboard
+![Dashboard](screenshots/Screenshot 2026-12-24 223625.png)
+
+### Book Ticket
+![Book Ticket](screenshots/Screenshot 2026-12-24 223740.png)
+
+### View Reservation
+![View Reservation](screenshots/Screenshot 2026-12-24 223753.png)
+
+### Cancel Ticket
+![Cancel Ticket](screenshots/Screenshot 2026-12-24 223827.png)
+
+### Ticket Confirmation
+![Ticket Confirmation](screenshots/Screenshot 2026-12-24 223937.png)
