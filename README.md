@@ -33,7 +33,7 @@ The application uses Java Swing for its graphical user interface and MySQL for d
 
 ## Project Structure
 
-```text
+
 OnlineReservationSystem
 │
 ├── src/main/java/com/reservation
@@ -45,3 +45,26 @@ OnlineReservationSystem
 │
 ├── pom.xml
 └── README.md
+## Database Setup
+
+1. Install MySQL Server.
+2. Create a database named `online_reservation`.
+3. Create the required tables: `users`, `trains`, and `reservations`.
+4. Insert sample train details into the `trains` table.
+5. Configure the following environment variables in IntelliJ IDEA Run Configuration:
+
+   - `DB_URL` – `jdbc:mysql://localhost:3306/online_reservation`
+   - `DB_USER` – Your MySQL username.
+   - `DB_PASSWORD` – Your MySQL password.
+
+**Note:** Do not upload database passwords or other sensitive credentials to GitHub.
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project in IntelliJ IDEA.
+3. Configure the MySQL database.
+4. Set the required database environment variables.
+5. Allow Maven to download the dependencies.
+6. Run Main.java.
+7. Log in using your configured user account.
