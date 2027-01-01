@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraSpace | Discover Your Next Book</title>
+    <meta name="description" content="Explore books, discover new ideas and manage your digital library with LibraSpace.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">LibraSpace<span style="color:#c69c6d">.</span></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+                <li class="nav-item"><a class="nav-link" href="#popular">Discover Books</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            </ul>
+
+            <div class="d-flex gap-2">
+                <a href="pages/login.html" class="btn btn-outline-primary">Login</a>
+                <a href="pages/register.html" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <span class="badge rounded-pill px-3 py-2 mb-3" style="background:#eee3d4;color:#183b56;">
+                    YOUR DIGITAL READING DESTINATION
+                </span>
+
+                <h1>Every book opens a new world of possibilities.</h1>
+
+                <p>
+                    Discover inspiring stories, explore knowledge and find your next favourite book.
+                    Your reading journey starts here.
+                </p>
+
+                <div class="search-box">
+                    <input type="text" id="homeSearch" placeholder="Search by book title or author...">
+                    <button class="btn btn-primary" onclick="searchBooks()">Search</button>
+                </div>
+
+                <div id="searchResults" class="row g-3 mt-3"></div>
+
+                <div class="d-flex gap-4 mt-4 flex-wrap">
+                    <div>
+                        <h4 class="fw-bold mb-0" style="color:#183b56;">Explore</h4>
+                        <small class="text-secondary">New knowledge</small>
+                    </div>
+                    <div>
+                        <h4 class="fw-bold mb-0" style="color:#183b56;">Discover</h4>
+                        <small class="text-secondary">Great stories</small>
+                    </div>
+                    <div>
+                        <h4 class="fw-bold mb-0" style="color:#183b56;">Read</h4>
+                        <small class="text-secondary">Every day</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 text-center mt-5 mt-lg-0">
+                <div class="p-5 rounded-4" style="background:#eae1d4;">
+                    <div style="font-size:110px;">📚</div>
+                    <h3 class="fw-bold" style="font-family:'Playfair Display',serif;color:#183b56;">
+                        A World Between Pages
+                    </h3>
+                    <p class="text-secondary mb-0">Read more. Discover more. Grow more.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="categories-section" id="categories">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="text-uppercase fw-bold small" style="color:#c69c6d;letter-spacing:2px;">
+                Explore Collections
+            </span>
+            <h2 class="section-heading mt-2">Find Your Interest</h2>
+            <p class="section-subtitle">Explore books across different categories.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-6 col-lg-3">
+                <div class="category-card text-center">
+                    <div class="category-icon">💻</div>
+                    <h5>Programming</h5>
+                    <p class="text-secondary mb-0">Technology and coding</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="category-card text-center">
+                    <div class="category-icon">🔬</div>
+                    <h5>Science</h5>
+                    <p class="text-secondary mb-0">Discover new ideas</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="category-card text-center">
+                    <div class="category-icon">📖</div>
+                    <h5>Literature</h5>
+                    <p class="text-secondary mb-0">Stories and classics</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="category-card text-center">
+                    <div class="category-icon">🚀</div>
+                    <h5>Technology</h5>
+                    <p class="text-secondary mb-0">Innovation and future</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="popular-section" id="popular" style="background:#f0eee9;">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-3">
+            <div>
+                <span class="text-uppercase fw-bold small" style="color:#c69c6d;letter-spacing:2px;">
+                    Handpicked Collection
+                </span>
+                <h2 class="section-heading mt-2">Discover Popular Books</h2>
+                <p class="section-subtitle">Find something worth reading today.</p>
+            </div>
+            <a href="pages/login.html" class="btn btn-outline-primary">Explore Library →</a>
+        </div>
+
+        <div class="row g-4" id="popularBooks">
+            <div class="col-12 text-center text-secondary">Loading books...</div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5" id="about">
+    <div class="container">
+        <div class="text-center py-4">
+            <h2 class="section-heading">A Better Way to Experience Books</h2>
+            <p class="section-subtitle mx-auto" style="max-width:650px;">
+                LibraSpace brings readers and books together through a simple digital library experience.
+                Browse collections, manage your reading and discover something new.
+            </p>
+            <a href="pages/register.html" class="btn btn-primary mt-3">Start Your Journey</a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <h4>LibraSpace.</h4>
+                <p class="mt-3">Your space for knowledge, imagination and discovery.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h6 class="text-white fw-bold">Quick Links</h6>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="#categories">Categories</a></p>
+                <p><a href="pages/login.html">Login</a></p>
+            </div>
+
+            <div class="col-md-3">
+                <h6 class="text-white fw-bold">Account</h6>
+                <p><a href="pages/register.html">Register</a></p>
+                <p><a href="pages/login.html">Member Login</a></p>
+            </div>
+        </div>
+
+        <hr style="border-color:#526777;">
+
+        <div class="text-center small">
+            © 2027 LibraSpace. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
